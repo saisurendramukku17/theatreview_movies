@@ -28,7 +28,7 @@ export const CATALOG: CatalogMovie[] = [
   {
     id: 'SALAAR',
     film: 'SALAAR',
-    label: 'Kateramma Scene',
+    label: 'Trailer',
     url: 'https://www.youtube.com/watch?v=NQjiHbdWQOc',
     channel: 'Netflix India',
     kind: 'youtube',
@@ -37,7 +37,7 @@ export const CATALOG: CatalogMovie[] = [
   {
     id: 'JERSEY',
     film: 'JERSEY',
-    label: 'Edit Video from Jersey',
+    label: 'Edit from Jersey',
     url: 'https://www.youtube.com/watch?v=Kdf3D3SkHzw',
     channel: 'GV MEDIAWORKS',
     kind: 'youtube',
